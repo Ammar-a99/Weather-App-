@@ -1,0 +1,52 @@
+<html>
+  <head>
+    <title>express project</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>{{title}}</h1>
+      <form id="form1">
+        <input type="text" id="country"/>
+        <button type="submit">Search for weather</button>
+    </form>
+
+  <section id="weather-results" class="weather-results" aria-live="polite">
+    <article class="weather-card">
+     <span class="weather-label">country</span>
+     <p id="location" class="weather-value"></p>
+    </article>
+
+    <article class="weather-card">
+     <span class="weather-label">weather</span>
+     <p id="forecast" class="weather-value"></p>
+    </article>
+
+    <article class="weather-card">
+     <span class="weather-label">temperature </span>
+     <p id="temperature" class="weather-value"></p>
+    </article>
+
+    <article class="weather-card">
+     <span class="weather-label">longitude </span>
+     <p id="longitude" class="weather-value"></p>
+    </article>
+
+    <article class="weather-card">
+     <span class="weather-label">latitude </span>
+     <p id="latitude" class="weather-value"></p>
+    </article>
+  </section>
+
+    <p id="error"></p>
+    <p id="location"></p>
+    <p id="forecast"></p>
+    <p id="longitude"></p>
+    <p id="latitude"></p>
+    <p id="temperature"></p>
+
+    <p id="error" role="alert" aria-live="polite"></p>
+
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
